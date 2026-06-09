@@ -1,0 +1,4 @@
+<additional>
+    <!-- Duplicate `tlLogic id="J"` removed to avoid conflict with
+         the traffic light logic already defined in `network.net.xml`. -->
+</additional>

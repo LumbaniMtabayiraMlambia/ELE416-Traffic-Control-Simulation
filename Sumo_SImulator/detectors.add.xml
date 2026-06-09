@@ -1,0 +1,6 @@
+<additional>
+    <inductionLoop id="loop_n" lane="n_in_0" pos="10" freq="1" file="loop_n.det.xml"/>
+    <inductionLoop id="loop_s" lane="s_in_0" pos="10" freq="1" file="loop_s.det.xml"/>
+    <inductionLoop id="loop_e" lane="e_in_0" pos="10" freq="1" file="loop_e.det.xml"/>
+    <inductionLoop id="loop_w" lane="w_in_0" pos="10" freq="1" file="loop_w.det.xml"/>
+</additional>

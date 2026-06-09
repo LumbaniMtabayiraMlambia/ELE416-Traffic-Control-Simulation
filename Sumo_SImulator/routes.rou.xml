@@ -1,0 +1,8 @@
+<routes>
+    <vType id="car" accel="1.0" decel="4.5" length="5" maxSpeed="13.9"/>
+
+    <flow id="ns" type="car" begin="0" end="1000" number="300" from="n_in" to="s_out"/>
+    <flow id="sn" type="car" begin="0" end="1000" number="300" from="s_in" to="n_out"/>
+    <flow id="ew" type="car" begin="0" end="1000" number="200" from="e_in" to="w_out"/>
+    <flow id="we" type="car" begin="0" end="1000" number="200" from="w_in" to="e_out"/>
+</routes>
